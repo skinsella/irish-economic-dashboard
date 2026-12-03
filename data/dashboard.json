@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:31:31.656Z",
+  "generatedAt": "2026-12-03T09:05:06.656Z",
   "status": "refreshed",
   "series": [
     {
@@ -124,10 +124,6 @@
       "section": "Macro",
       "observations": [
         {
-          "period": "2024 November",
-          "value": 4.3
-        },
-        {
           "period": "2024 December",
           "value": 4.5
         },
@@ -137,7 +133,7 @@
         },
         {
           "period": "2025 February",
-          "value": 4.4
+          "value": 4.5
         },
         {
           "period": "2025 March",
@@ -145,11 +141,11 @@
         },
         {
           "period": "2025 April",
-          "value": 4.6
+          "value": 4.5
         },
         {
           "period": "2025 May",
-          "value": 4.6
+          "value": 4.5
         },
         {
           "period": "2025 June",
@@ -169,7 +165,7 @@
         },
         {
           "period": "2025 October",
-          "value": 4.7
+          "value": 4.6
         },
         {
           "period": "2025 November",
@@ -177,7 +173,7 @@
         },
         {
           "period": "2025 December",
-          "value": 4.7
+          "value": 4.8
         },
         {
           "period": "2026 January",
@@ -185,7 +181,7 @@
         },
         {
           "period": "2026 February",
-          "value": 5
+          "value": 5.1
         },
         {
           "period": "2026 March",
@@ -217,7 +213,11 @@
         },
         {
           "period": "2026 October",
-          "value": 4.8
+          "value": 4.7
+        },
+        {
+          "period": "2026 November",
+          "value": 4.7
         }
       ]
     },
