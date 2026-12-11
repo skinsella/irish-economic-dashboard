@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:28:39.833Z",
+  "generatedAt": "2026-12-11T00:13:41.644Z",
   "status": "refreshed",
   "series": [
     {
@@ -13,10 +13,6 @@
       },
       "section": "Macro",
       "observations": [
-        {
-          "period": "2024 November",
-          "value": 1
-        },
         {
           "period": "2024 December",
           "value": 1.4
@@ -108,6 +104,10 @@
         {
           "period": "2026 October",
           "value": 4.3
+        },
+        {
+          "period": "2026 November",
+          "value": 4.2
         }
       ]
     },
