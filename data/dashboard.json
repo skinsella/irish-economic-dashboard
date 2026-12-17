@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:57:22.984Z",
+  "generatedAt": "2026-12-17T14:23:44.965Z",
   "status": "refreshed",
   "series": [
     {
@@ -562,10 +562,6 @@
       "section": "Households and firms",
       "observations": [
         {
-          "period": "2024 October",
-          "value": 9.7
-        },
-        {
           "period": "2024 November",
           "value": 9.6
         },
@@ -656,6 +652,10 @@
         {
           "period": "2026 September",
           "value": 4.7
+        },
+        {
+          "period": "2026 October",
+          "value": 4.4
         }
       ]
     }
